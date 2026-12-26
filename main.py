@@ -56,6 +56,7 @@ print(ctest)
 print(ctest)
 print()
 
+print(f"color name: 272{ct}{cv}")
 print(f"hsl({chsl[0]}, {chsl[1]}%, {chsl[2]}%)")
 print(f"rgb{crgb}")
 print(f"{chex}")
