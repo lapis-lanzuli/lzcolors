@@ -1,0 +1,45 @@
+:root {
+	--accent-0: #000000;
+	--accent-5: #0e001a;
+	--accent-10: #1b0033;
+	--accent-15: #29004d;
+	--accent-20: #360066;
+	--accent-25: #440080;
+	--accent-30: #520099;
+	--accent-35: #5f00b3;
+	--accent-40: #6d00cc;
+	--accent-45: #7a00e6;
+	--accent-50: #8800ff;
+	--accent-55: #941aff;
+	--accent-60: #a033ff;
+	--accent-65: #ac4dff;
+	--accent-70: #b866ff;
+	--accent-75: #c380ff;
+	--accent-80: #cf99ff;
+	--accent-85: #dbb3ff;
+	--accent-90: #e7ccff;
+	--accent-95: #f3e5ff;
+	--accent-100: #ffffff;
+
+	--accent-d0: #000000;
+	--accent-d5: #0d0613;
+	--accent-d10: #1a0d26;
+	--accent-d15: #281339;
+	--accent-d20: #35194d;
+	--accent-d25: #422060;
+	--accent-d30: #4f2673;
+	--accent-d35: #5c2d86;
+	--accent-d40: #693399;
+	--accent-d45: #7739ac;
+	--accent-d50: #8440bf;
+	--accent-d55: #9053c6;
+	--accent-d60: #9c66cc;
+	--accent-d65: #a979d2;
+	--accent-d70: #b58cd9;
+	--accent-d75: #c19fdf;
+	--accent-d80: #ceb3e6;
+	--accent-d85: #dac6ec;
+	--accent-d90: #e6d9f2;
+	--accent-d95: #f3ecf9;
+	--accent-d100: #ffffff;
+}
